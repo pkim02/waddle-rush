@@ -1,0 +1,10 @@
+{
+  "name": "waddle-rush",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/cup.mjs && node tests/arcade.mjs && node tests/tracking.mjs && node tests/pose.mjs && node tests/bot.mjs"
+  }
+}
